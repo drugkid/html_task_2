@@ -1,0 +1,17 @@
+body {
+    background-color: #fdb5b5; 
+    font-family: "Times New Roman", serif;
+    color: #000;
+    margin: 40px;
+}
+
+h1 {
+    text-align: left;
+    font-weight: bold;
+}
+
+p {
+    line-height: 1.6;
+    margin-bottom: 20px;
+    font-style: italic;
+}
